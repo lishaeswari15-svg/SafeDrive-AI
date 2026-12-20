@@ -1,4 +1,5 @@
 
+
 # SafeDrive AI
 ### Intelligent Driver Monitoring and Alert System
 
@@ -166,3 +167,17 @@ https://github.com/lishaeswari15-svg/SafeDrive-AI
 ## 13. Disclaimer
 
 SafeDrive AI is an educational and experimental prototype. It is not a certified vehicle safety system and must not be relied upon as a substitute for driver attention or professional automotive safety equipment.
+
+## 14. Project Screenshots
+
+### Normal Attentive Condition
+
+![Attentive](screenshot/Screenshot%202026-12-20%20011136.png)
+
+### Drowsiness Detection Alert
+
+![Drowsiness Alert](screenshot/Screenshot%202026-12-20%20011201.png)
+
+### Yawning Detection Alert
+
+![Yawning Alert](screenshot/Screenshot%202026-12-20%20011219.png)
