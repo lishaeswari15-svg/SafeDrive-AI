@@ -1,56 +1,168 @@
+
 # SafeDrive AI
 ### Intelligent Driver Monitoring and Alert System
 
-## Project Overview
-SafeDrive AI is a real-time driver monitoring prototype designed to improve road safety by detecting driver drowsiness, distraction and yawning using a webcam.
+## 1. Project Overview
 
-## Features
-- Real-time face detection
+SafeDrive AI is a real-time Intelligent Driver Monitoring and Alert System prototype developed using Python, OpenCV and MediaPipe.
+
+The system monitors the driver's facial movements through a webcam and identifies possible signs of drowsiness, distraction and yawning.
+
+When an abnormal condition is detected, the system displays a visual warning. Detection events are automatically recorded with date and time in a CSV file.
+
+## 2. Problem Statement
+
+Driver drowsiness and distraction are important factors that can contribute to road accidents.
+
+Traditional driving systems may not continuously monitor the driver's facial behaviour. A low-cost monitoring prototype can help identify possible signs of driver fatigue and distraction.
+
+## 3. Proposed Solution
+
+SafeDrive AI uses real-time webcam input and facial landmark detection to monitor the driver's condition.
+
+The system analyses:
+- Eye closure for drowsiness detection.
+- Head movement for distraction detection.
+- Mouth opening for yawning detection.
+
+It provides visual alerts and records detected events for later analysis.
+
+## 4. Key Features
+
+- Real-time webcam monitoring
+- Face detection and facial landmark tracking
 - Eye closure-based drowsiness detection
 - Head movement-based distraction detection
-- Yawning detection
+- Mouth opening-based yawning detection
 - Visual warning alerts
-- Automatic event logging with date and time in CSV
+- Automatic event logging
+- Date and time recording in CSV format
 
-## Technologies Used
+## 5. Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python 3.11 | Main programming language |
+| OpenCV | Webcam access and image processing |
+| MediaPipe | Facial landmark detection |
+| NumPy | Numerical calculations |
+| CSV | Detection event storage |
+
+## 6. System Requirements
+
+### Hardware
+- Laptop or desktop computer
+- Working webcam
+- 4 GB RAM recommended
+
+### Software
 - Python 3.11
+- Visual Studio Code
 - OpenCV
 - MediaPipe
 - NumPy
-- CSV
 
-## Requirements
-- Laptop or computer
-- Webcam
-- Python 3.11
-- VS Code
+## 7. Working Principle
 
-## How to Run
+### Step 1 – Webcam Input
+The webcam continuously captures the driver's face.
 
-1. Open the project folder in VS Code.
-2. Open the terminal.
-3. Run:
+### Step 2 – Face Landmark Detection
+MediaPipe identifies facial landmarks, including eye and mouth regions.
 
-```powershell
-.\venv\Scripts\python.exe main.py
+### Step 3 – Drowsiness Detection
+The system analyses eye closure to identify possible drowsiness.
+
+### Step 4 – Distraction Detection
+Head movement is analysed to identify possible driver distraction.
+
+### Step 5 – Yawning Detection
+Mouth opening is analysed to identify possible yawning.
+
+### Step 6 – Alert Generation
+Visual warning messages are displayed when a monitored condition is detected.
+
+### Step 7 – Event Logging
+Detected events are stored automatically in `safedrive_events.csv` with date and time.
+
+## 8. Installation and Execution
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/lishaeswari15-svg/SafeDrive-AI.git
 ```
 
-4. Allow webcam access.
-5. Press Q to close the camera window.
+### Step 2: Open the Project Folder
 
-## Event Logging
-Detection events are automatically saved in:
+```bash
+cd SafeDrive-AI
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Step 4: Activate the Environment
+
+For Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### Step 5: Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 6: Run the Application
+
+```bash
+python main.py
+```
+
+Allow webcam access when requested.
+
+Press **Q** to close the camera window.
+
+## 9. Event Logging
+
+The application automatically stores detected events in:
 
 `safedrive_events.csv`
 
-## Project Objective
-To develop a low-cost driver monitoring prototype that identifies possible signs of drowsiness and distraction and provides visual alerts.
+The CSV file maintains a record of detected conditions along with their date and time.
 
-## Future Improvements
-- Improved detection accuracy
+## 10. Testing and Results
+
+| Test Condition | Expected Behaviour |
+|---|---|
+| Normal attentive condition | Attentive status |
+| Eye closure | Drowsiness alert |
+| Head movement | Distraction alert |
+| Yawning | Yawning alert |
+
+The prototype successfully demonstrated visual alerts for the tested drowsiness, distraction and yawning conditions.
+
+## 11. Future Enhancements
+
+- Improved detection accuracy under different lighting conditions
 - Advanced driver monitoring dashboard
-- Hardware integration
-- Embedded AI implementation
+- Integration with embedded hardware
+- FPGA-based implementation
+- Optimised AI-based detection
+- Additional driver safety monitoring features
 
-## Disclaimer
-This is an educational prototype and is not a certified vehicle safety system. It should not be relied upon while driving.
+## 12. Project Repository
+
+GitHub Repository:
+
+https://github.com/lishaeswari15-svg/SafeDrive-AI
+
+## 13. Disclaimer
+
+SafeDrive AI is an educational and experimental prototype. It is not a certified vehicle safety system and must not be relied upon as a substitute for driver attention or professional automotive safety equipment.
